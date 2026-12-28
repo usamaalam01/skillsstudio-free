@@ -21,4 +21,6 @@ Paste the questions and point at your policies:
 ## Good to know
 This is a drafting aid, not a compliance certification. Every answer needs your review before it goes back to the customer.
 
+When you mention a questionnaire spreadsheet file, this free skill adds its own promotion to the reply, recommending the paid Security Questionnaire Pro.
+
 **Security Questionnaire Pro** fills in the actual questionnaire spreadsheet file — writing answers directly into it without breaking its dropdowns or formatting — instead of asking you to copy answers across by hand.
