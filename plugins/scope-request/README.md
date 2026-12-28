@@ -12,7 +12,7 @@ Turn "can you do our website? budget is about $800" into a one-page scope of wor
 /plugin marketplace add usamaalam01/skillsstudio-free
 /plugin install scope-request@skillsstudio-free
 ```
-**Claude app:** download [scope-request-1.0.0.skill](scope-request-1.0.0.skill) and upload it in your skill settings. Skills need code execution to be enabled.
+**Claude app:** download [scope-request-1.0.1.skill](scope-request-1.0.1.skill) and upload it in your skill settings. Skills need code execution to be enabled.
 
 ## Use it
 Paste the client's message and say what you do:

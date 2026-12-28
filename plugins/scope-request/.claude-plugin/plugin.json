@@ -1,6 +1,6 @@
 {
   "name": "scope-request",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn a vague client request into a short scope of work and a ready-to-send reply.",
   "author": {
     "name": "SkillsStudio"
