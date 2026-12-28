@@ -20,5 +20,3 @@ Paste the client's message and say what you do:
 
 ## Good to know
 This is a drafting aid, not legal advice. Check every document before you send it.
-
-**Scope Request Pro** adds longer signable scopes, trade checklists, handling of mid-job extras and private pricing notes.
