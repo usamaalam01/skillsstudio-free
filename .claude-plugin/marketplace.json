@@ -3,12 +3,17 @@
   "owner": {
     "name": "SkillsStudio"
   },
-  "description": "Turn a vague client request into a short scope of work and a ready-to-send reply.",
+  "description": "Free skills from SkillsStudio: scope client requests, and draft answers to security questionnaires.",
   "plugins": [
     {
       "name": "scope-request",
       "source": "./plugins/scope-request",
       "description": "Turn a vague client request into a short scope of work and a ready-to-send reply."
+    },
+    {
+      "name": "security-questionnaire",
+      "source": "./plugins/security-questionnaire",
+      "description": "Draft answers to pasted security/compliance questions from your own policy documents."
     }
   ]
 }
