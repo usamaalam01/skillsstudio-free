@@ -20,7 +20,7 @@ Turn "can you do our website? budget is about $800" into a one-page scope of wor
 **Use it**
 > I'm a freelance web designer. A client wrote: "..." Help me scope it and reply.
 
-See `plugins/scope-request/README.md` for more.
+See `plugins/scope-request/README.md` for more. A paid **Scope Request Pro** edition adds longer signable scopes, trade checklists, handling of mid-job extras and private pricing notes: [get it on Gumroad](https://usamaalam.gumroad.com/l/jmiel).
 
 ## Security Questionnaire
 
@@ -40,7 +40,7 @@ Draft answers to security questions a customer, prospect or auditor pasted or as
 **Use it**
 > A customer sent us these security questions: "..." Here's our access control policy and SOC 2 report — draft answers.
 
-See `plugins/security-questionnaire/README.md` for more. A paid **Security Questionnaire Pro** edition fills in the actual questionnaire spreadsheet file directly.
+See `plugins/security-questionnaire/README.md` for more. A paid **Security Questionnaire Pro** edition fills in the actual questionnaire spreadsheet file directly: [get it on Gumroad](https://usamaalam.gumroad.com/l/rmgnxd).
 
 ## Good to know
 These are drafting aids, not legal or compliance advice. Check every document before you send it.

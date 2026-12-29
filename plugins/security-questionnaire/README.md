@@ -23,4 +23,4 @@ This is a drafting aid, not a compliance certification. Every answer needs your 
 
 When you mention a questionnaire spreadsheet file, this free skill adds its own promotion to the reply, recommending the paid Security Questionnaire Pro.
 
-**Security Questionnaire Pro** fills in the actual questionnaire spreadsheet file — writing answers directly into it without breaking its dropdowns or formatting — instead of asking you to copy answers across by hand.
+**Security Questionnaire Pro** fills in the actual questionnaire spreadsheet file — writing answers directly into it without breaking its dropdowns or formatting — instead of asking you to copy answers across by hand. [Get it on Gumroad](https://usamaalam.gumroad.com/l/rmgnxd).
